@@ -1,22 +1,25 @@
 @charset "UTF-8";
 
-* { box-sizing: border-box; }
+* {
+    box-sizing: border-box;
+}
 
 body {
     margin: 0;
-    background: #dceaf4;
-    color: #17202a;
+    background: linear-gradient(135deg, #dff4e4 0%, #edf8ef 100%);
+    color: #173d27;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
 }
 
 #documento {
-    min-height: 100vh;
+    min-height: calc(100vh - 40px);
     width: min(1100px, 92%);
     margin: 20px auto;
     background: #ffffff;
-    border-radius: 10px;
-    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+    border: 1px solid #b6d3bf;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(27, 94, 52, 0.16);
     overflow: hidden;
 }
 
@@ -24,26 +27,36 @@ header {
     display: flex;
     align-items: center;
     gap: 16px;
-    min-height: 64px;
-    padding: 8px 18px;
-    background: #174b69;
+    min-height: 68px;
+    padding: 10px 20px;
+    background: linear-gradient(90deg, #176b43, #26975f);
     color: #ffffff;
 }
 
-header #logo img { max-height: 48px; }
-header #titulo { font-size: 1.35em; font-weight: bold; }
-
-#barraLogin {
-    padding: 7px 18px;
-    text-align: right;
-    background: #eef5f8;
+header #logo img {
+    max-height: 48px;
 }
 
-#barraLogin a { color: #174b69; font-weight: bold; }
+header #titulo {
+    font-size: 1.35em;
+    font-weight: bold;
+}
+
+#barraLogin {
+    padding: 8px 20px;
+    text-align: right;
+    background: #edf7f0;
+    border-bottom: 1px solid #cbe3d2;
+}
+
+#barraLogin a {
+    color: #176b43;
+    font-weight: bold;
+}
 
 #barraMenu {
-    padding: 8px 18px;
-    background: #2d6b88;
+    padding: 9px 20px;
+    background: #205d3b;
 }
 
 #barraMenu ul {
@@ -58,55 +71,102 @@ header #titulo { font-size: 1.35em; font-weight: bold; }
 #barraMenu a,
 #barraMenu span {
     display: block;
-    padding: 7px 10px;
+    padding: 8px 12px;
     color: #ffffff;
+    border-radius: 5px;
     text-decoration: none;
 }
 
-#barraMenu a:hover { background: #174b69; border-radius: 4px; }
+#barraMenu a:hover,
+#barraMenu a:focus {
+    background: #50a875;
+}
 
 #barraUbicacion {
-    padding: 8px 18px;
-    background: #d8e8ef;
-    color: #174b69;
+    padding: 9px 20px;
+    background: #dcefe2;
+    color: #205d3b;
+    border-bottom: 1px solid #b6d3bf;
 }
 
-#barraUbicacion a { color: #174b69; }
+#barraUbicacion a {
+    color: #176b43;
+    font-weight: bold;
+}
 
-.enlace-seguro { padding: 8px 18px 0; }
-.enlace-seguro a { color: #174b69; }
+.enlace-seguro {
+    padding: 10px 20px 0;
+}
 
-main { min-height: 320px; padding: 18px; }
-main h1, main h2 { color: #174b69; }
+.enlace-seguro a {
+    color: #176b43;
+    font-weight: bold;
+}
+
+main {
+    min-height: 320px;
+    padding: 22px;
+}
+
+main h1,
+main h2 {
+    color: #176b43;
+}
 
 footer {
-    padding: 12px 18px;
+    padding: 14px 20px;
     text-align: center;
-    background: #eef5f8;
+    background: #edf7f0;
+    border-top: 1px solid #cbe3d2;
 }
 
-form { margin: 16px 0; }
-form label { display: inline-block; margin: 6px 8px 6px 0; }
-input, select, textarea, button {
-    padding: 8px;
-    border: 1px solid #7e979f;
-    border-radius: 4px;
+form {
+    margin: 16px 0;
+}
+
+form label {
+    display: inline-block;
+    margin: 6px 8px 6px 0;
+}
+
+input,
+select,
+textarea,
+button {
+    padding: 9px;
+    border: 1px solid #86b394;
+    border-radius: 5px;
     font: inherit;
 }
-button, .boton {
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #73bd8d;
+    border-color: #176b43;
+}
+
+button,
+.boton {
     display: inline-block;
     margin: 4px 0;
-    background: #174b69;
+    background: #176b43;
     color: #ffffff;
+    border: none;
     cursor: pointer;
     text-decoration: none;
 }
-button:hover, .boton:hover { background: #2d6b88; }
+
+button:hover,
+.boton:hover {
+    background: #26975f;
+}
 
 .for_texto {
-    border: 1px solid #b7ccd5;
-    background: #f5f9fa;
-    padding: 10px;
+    border: 1px solid #b6d3bf;
+    background: #f3faf5;
+    border-radius: 6px;
+    padding: 12px;
 }
 
 .error {
@@ -114,6 +174,7 @@ button:hover, .boton:hover { background: #2d6b88; }
     border: 1px solid #b42318;
     background: #fee4e2;
     color: #b42318;
+    border-radius: 5px;
 }
 
 .correcto {
@@ -121,4 +182,29 @@ button:hover, .boton:hover { background: #2d6b88; }
     border: 1px solid #157347;
     background: #d1e7dd;
     color: #157347;
+    border-radius: 5px;
+}
+
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla th {
+    background: #176b43;
+    color: #ffffff;
+}
+
+.tabla tr.par {
+    background: #edf7f0;
+}
+
+.tabla tr.impar {
+    background: #ffffff;
+}
+
+table th,
+table td {
+    padding: 8px;
+    border: 1px solid #9fc8aa;
 }
