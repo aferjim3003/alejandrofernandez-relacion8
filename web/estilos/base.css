@@ -1,0 +1,124 @@
+@charset "UTF-8";
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #dceaf4;
+    color: #17202a;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+#documento {
+    min-height: 100vh;
+    width: min(1100px, 92%);
+    margin: 20px auto;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-height: 64px;
+    padding: 8px 18px;
+    background: #174b69;
+    color: #ffffff;
+}
+
+header #logo img { max-height: 48px; }
+header #titulo { font-size: 1.35em; font-weight: bold; }
+
+#barraLogin {
+    padding: 7px 18px;
+    text-align: right;
+    background: #eef5f8;
+}
+
+#barraLogin a { color: #174b69; font-weight: bold; }
+
+#barraMenu {
+    padding: 8px 18px;
+    background: #2d6b88;
+}
+
+#barraMenu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#barraMenu a,
+#barraMenu span {
+    display: block;
+    padding: 7px 10px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+#barraMenu a:hover { background: #174b69; border-radius: 4px; }
+
+#barraUbicacion {
+    padding: 8px 18px;
+    background: #d8e8ef;
+    color: #174b69;
+}
+
+#barraUbicacion a { color: #174b69; }
+
+.enlace-seguro { padding: 8px 18px 0; }
+.enlace-seguro a { color: #174b69; }
+
+main { min-height: 320px; padding: 18px; }
+main h1, main h2 { color: #174b69; }
+
+footer {
+    padding: 12px 18px;
+    text-align: center;
+    background: #eef5f8;
+}
+
+form { margin: 16px 0; }
+form label { display: inline-block; margin: 6px 8px 6px 0; }
+input, select, textarea, button {
+    padding: 8px;
+    border: 1px solid #7e979f;
+    border-radius: 4px;
+    font: inherit;
+}
+button, .boton {
+    display: inline-block;
+    margin: 4px 0;
+    background: #174b69;
+    color: #ffffff;
+    cursor: pointer;
+    text-decoration: none;
+}
+button:hover, .boton:hover { background: #2d6b88; }
+
+.for_texto {
+    border: 1px solid #b7ccd5;
+    background: #f5f9fa;
+    padding: 10px;
+}
+
+.error {
+    padding: 10px;
+    border: 1px solid #b42318;
+    background: #fee4e2;
+    color: #b42318;
+}
+
+.correcto {
+    padding: 10px;
+    border: 1px solid #157347;
+    background: #d1e7dd;
+    color: #157347;
+}
