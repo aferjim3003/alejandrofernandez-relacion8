@@ -2,7 +2,7 @@
 
 function paginaError(string $mensaje): void
 {
-    http_response_code(403);
+    header("HTTP/1.0 404 $mensaje");
     inicioCabecera("Error - Relación 8");
     finCabecera();
     inicioCuerpo("ERROR", array(array("TEXTO" => "Inicio", "LINK" => "/index.php"), array("TEXTO" => "Error")));
@@ -99,7 +99,7 @@ function finCuerpo(): void
         </main>
         <footer>
             <hr>
-            <div>&copy; 2DAW - Relación 8 - 2026/27</div>
+            <div>&copy; Alejandro Fernández - Relacion 8</div>
         </footer>
     </div>
 </body>
